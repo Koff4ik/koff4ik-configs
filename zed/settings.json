@@ -1,0 +1,189 @@
+// Zed settings
+{
+    // ИИ выключен, блок "agent" больше не нужен
+    "status_bar": {
+        "active_language_button": false
+    },
+    "disable_ai": true,
+
+    "telemetry": {
+        "diagnostics": false,
+        "metrics": false,
+    },
+
+    // --- Панели ---
+    "icon_theme": "Material Icon Theme",
+    "outline_panel": { "button": false },
+    "collaboration_panel": { "button": false },
+    "project_panel": {
+        "dock": "left",
+        "auto_fold_dirs": false,
+    },
+
+    // --- Шрифты и редактор ---
+    "base_keymap": "VSCode",
+    "ui_font_size": 14,
+    "buffer_font_size": 14.0,
+    "buffer_font_family": "Ubuntu Mono",
+    "buffer_font_fallbacks": ["Menlo", "Monaco", "Courier New", "monospace"],
+    "terminal": {
+        "font_family": "Ubuntu Mono",
+        "blinking": "off",
+    },
+    "tab_size": 4,
+    "hard_tabs": false,
+    "auto_indent": "preserve_indent",
+    "auto_indent_on_paste": false,
+    "sticky_scroll": { "enabled": false },
+    "cursor_blink": false,
+
+    // --- Скорость ---
+    "minimap": { "show": "never" },
+    "autosave": {
+        "after_delay": {
+            "milliseconds": 1000,
+        },
+    },
+    "format_on_save": "on",
+    "inlay_hints": { "enabled": false },
+    "git": { "inline_blame": { "enabled": false } },
+    "file_scan_exclusions": [
+        "**/.git",
+        "**/.svn",
+        "**/.hg",
+        "**/.jj",
+        "**/CVS",
+        "**/.DS_Store",
+        "**/Thumbs.db",
+        "**/.classpath",
+        "**/.settings",
+        "**/node_modules",
+        "**/.svelte-kit",
+        "**/build",
+        "**/dist",
+    ],
+    "lsp_document_colors": "none",
+
+    "git_panel": {
+        "button": true,
+        "dock": "left",
+    },
+
+    // --- Тема (без изменений) ---
+    "theme": {
+        "mode": "dark",
+        "light": "One Light",
+        "dark": "One Dark Pro",
+    },
+    "semantic_tokens": "combined",
+    "global_lsp_settings": {
+        "semantic_token_rules": [
+            {
+                "token_type": "class",
+                "style": ["type.class"],
+            },
+            {
+                "token_type": "variable",
+                "token_modifiers": ["readonly"],
+                "style": ["constant"],
+            },
+        ],
+    },
+    "theme_overrides": {
+        "One Dark Pro": {
+            "syntax": {
+                "variable": {
+                    "color": "#e06c75",
+                },
+                "constant": {
+                    "color": "#e5c07b",
+                },
+                "type": {
+                    "color": "#4EC9B0",
+                    "font_style": "italic",
+                    "font_weight": 700,
+                },
+                "type.class": {
+                    "color": "#e5c07b",
+                    "font_style": "normal",
+                    "font_weight": 400,
+                },
+                "tag": {
+                    "color": "#569cd6",
+                },
+                "tag.component": {
+                    "color": "#4EC9B0",
+                },
+                "constructor": {
+                    "color": "#4EC9B0",
+                },
+            },
+        },
+    },
+
+    // --- Языки: везде tab_size 4 ---
+    "languages": {
+        "Svelte": {
+            "tab_size": 4,
+            "language_servers": [
+                "svelte-language-server",
+                "tailwindcss-language-server",
+                "...",
+            ],
+        },
+        "TypeScript": { "tab_size": 4 },
+        "TSX": { "tab_size": 4 },
+        "JavaScript": { "tab_size": 4 },
+        "JSON": { "tab_size": 4 },
+        "JSONC": { "tab_size": 4 },
+        "CSS": { "tab_size": 4 },
+        "SCSS": { "tab_size": 4 },
+        "HTML": { "tab_size": 4 },
+        "Markdown": { "tab_size": 4 },
+        "YAML": { "tab_size": 4 },
+        "Python": { "tab_size": 4 },
+        "Rust": { "tab_size": 4 },
+        "Go": { "tab_size": 4 },
+        "Shell Script": { "tab_size": 4 },
+    },
+
+    // --- Языковые серверы ---
+    "lsp": {
+        "vtsls": {
+            "settings": {
+                "typescript": {
+                    "tsserver": { "maxTsServerMemory": 2048 },
+                },
+            },
+        },
+        "svelte-language-server": {
+            "settings": {
+                "svelte": {
+                    "plugin": {
+                        "svelte": {
+                            "diagnostics": { "enable": true },
+                        },
+                    },
+                },
+            },
+        },
+        "eslint": {
+            "settings": { "run": "onSave" },
+        },
+        "tailwindcss-language-server": {
+            "settings": {
+                "tailwindCSS": {
+                    "files": {
+                        "exclude": [
+                            "**/.git/**",
+                            "**/node_modules/**",
+                            "**/.svelte-kit/**",
+                            "**/build/**",
+                            "**/dist/**",
+                        ],
+                    },
+                },
+            },
+        },
+    },
+}

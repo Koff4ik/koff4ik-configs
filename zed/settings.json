@@ -1,6 +1,16 @@
 // Zed settings
 {
     // ИИ выключен, блок "agent" больше не нужен
+    "agent": {
+        "default_model": {
+            "provider": "opencode",
+            "model": "go/deepseek-v4.1-flash",
+            "enable_thinking": true,
+            "effort": "high"
+        },
+        "favorite_models": [],
+        "model_parameters": []
+    },
     "language_models": {
         "opencode": {
             "show_zen_models": false,

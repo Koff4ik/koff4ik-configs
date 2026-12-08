@@ -1,10 +1,17 @@
 // Zed settings
 {
     // ИИ выключен, блок "agent" больше не нужен
-    "status_bar": {
-        "active_language_button": false
+    "language_models": {
+        "opencode": {
+            "show_zen_models": false,
+        },
     },
-    "disable_ai": true,
+    "status_bar": {
+        "active_language_button": false,
+    },
+    "disable_ai": false,
+
+    "restore_on_startup": "launchpad",
 
     "telemetry": {
         "diagnostics": false,

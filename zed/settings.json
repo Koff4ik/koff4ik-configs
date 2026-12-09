@@ -2,14 +2,29 @@
 {
     // ИИ выключен, блок "agent" больше не нужен
     "agent": {
+        "tool_permissions": {
+            "default": "allow",
+            "tools": {
+                "write_file": {
+                    "default": "allow",
+                },
+                "edit_file": {
+                    "default": "allow",
+                },
+                "terminal": {
+                    "default": "allow",
+                },
+            },
+        },
+        "enable_feedback": false,
         "default_model": {
             "provider": "opencode",
             "model": "go/deepseek-v4.1-flash",
             "enable_thinking": true,
-            "effort": "high"
+            "effort": "high",
         },
         "favorite_models": [],
-        "model_parameters": []
+        "model_parameters": [],
     },
     "language_models": {
         "opencode": {

@@ -1,7 +1,11 @@
 // Zed settings
 {
     // ИИ выключен, блок "agent" больше не нужен
+    "edit_predictions": {
+        "button": false
+    },
     "agent": {
+        "default_profile": "write",
         "tool_permissions": {
             "default": "allow",
             "tools": {
@@ -21,7 +25,7 @@
             "provider": "opencode",
             "model": "go/deepseek-v4.1-flash",
             "enable_thinking": true,
-            "effort": "high",
+            "effort": "max",
         },
         "favorite_models": [],
         "model_parameters": [],
@@ -59,6 +63,7 @@
     "buffer_font_family": "Ubuntu Mono",
     "buffer_font_fallbacks": ["Menlo", "Monaco", "Courier New", "monospace"],
     "terminal": {
+        "dock": "bottom",
         "font_family": "Ubuntu Mono",
         "blinking": "off",
     },

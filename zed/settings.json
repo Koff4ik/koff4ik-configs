@@ -1,6 +1,7 @@
 // Zed settings
 {
     // ИИ выключен, блок "agent" больше не нужен
+    "diff_view_style": "split",
     "edit_predictions": {
         "button": false
     },
